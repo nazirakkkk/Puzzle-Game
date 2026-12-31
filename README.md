@@ -15,9 +15,7 @@ A 2D puzzle game for Android made with Unity: drag animals onto their silhouette
 
 ## About the game
 
-- Two levels with different puzzle mechanics.
-- Children's background music 🎵 (provided by the course instructor).
-- A "You win!" message when a level is completed.
+This is an archived coursework project built with Unity for Android as part of the Game Development course at Astana IT University (based on Assignment 2: Puzzle Game). It features a main menu, background music, and two playable levels: dragging animal sprites onto their matching silhouettes, and rotating puzzle pieces to restore a full picture. The repository is kept as-is for reference and still contains a few known quirks, including a non-functional Exit button, `Free Aspect` scaling, and a minor win-condition bug on the second level. All sprites and background music were provided by the course instructor for educational purposes.
 
 ### Main menu
 
@@ -89,11 +87,9 @@ This message (mentioning `adb forward tcp:7201`) appears when a Unity Remote dev
 
 ```text
 Assets/            game scenes and assets
-Packages/          Unity package list
 ProjectSettings/   project settings
 ```
 
-`Library/`, `Temp/`, `Logs/` and `obj/` are not included: they are local cache folders that Unity generates itself.
 
 ## Credits and assets
 
