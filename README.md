@@ -1,6 +1,6 @@
 # 🧩 Puzzle Game
 
-A 2D puzzle game for Android made with Unity: drag animals onto their silhouettes and rebuild a picture by rotating its pieces. The game has children's background music provided by the course instructor.
+A 2D puzzle game for Android made with Unity: drag animals onto their silhouettes and rebuild a picture by rotating its pieces. 
 
 > **📦 Old study project (archive).** This is an old university assignment, uploaded to keep it as part of my coursework history. It is no longer developed or maintained and still has some [known issues](#known-issues).
 
